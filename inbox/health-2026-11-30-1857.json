@@ -1,0 +1,168 @@
+{
+  "activeCalories" : [
+    {
+      "date" : "2026-11-29",
+      "unit" : "kcal",
+      "value" : 26.849999999999998
+    }
+  ],
+  "basalCalories" : [
+    {
+      "date" : "2026-11-29",
+      "unit" : "kcal",
+      "value" : 3.5539999999999967
+    }
+  ],
+  "bmi" : [
+
+  ],
+  "bodyFat" : [
+
+  ],
+  "dietaryCarbohydrates" : [
+
+  ],
+  "dietaryEnergy" : [
+    {
+      "date" : "2026-11-29",
+      "unit" : "kcal",
+      "value" : 1260.0399780273438
+    },
+    {
+      "date" : "2026-11-30",
+      "unit" : "kcal",
+      "value" : 1262.57861328125
+    }
+  ],
+  "dietaryFatTotal" : [
+
+  ],
+  "dietaryProtein" : [
+
+  ],
+  "exerciseMinutes" : [
+
+  ],
+  "exportInfo" : {
+    "appVersion" : "1.7.0",
+    "buildNumber" : "5",
+    "dataTypes" : [
+      "stepCount",
+      "walkingDistance",
+      "activeCalories",
+      "basalCalories",
+      "exerciseMinutes",
+      "flightsClimbed",
+      "restingHeartRate",
+      "walkingHeartRate",
+      "heartRateVariability",
+      "oxygenSaturation",
+      "respiratoryRate",
+      "weight",
+      "bmi",
+      "bodyFat",
+      "leanBodyMass",
+      "dietaryEnergy",
+      "dietaryProtein",
+      "dietaryCarbohydrates",
+      "dietaryFatTotal",
+      "sleepTime",
+      "vo2Max",
+      "wristTemperature"
+    ],
+    "endDate" : "2026-11-30",
+    "exportDate" : "2026-11-30T15:57:20Z",
+    "measurementSystem" : "metric",
+    "startDate" : "2026-11-29"
+  },
+  "flightsClimbed" : [
+    {
+      "date" : "2026-11-29",
+      "unit" : "count",
+      "value" : 2
+    },
+    {
+      "date" : "2026-11-30",
+      "unit" : "count",
+      "value" : 3
+    }
+  ],
+  "heartRateVariability" : [
+
+  ],
+  "leanBodyMass" : [
+
+  ],
+  "oxygenSaturation" : [
+
+  ],
+  "respiratoryRate" : [
+
+  ],
+  "restingHeartRate" : [
+    {
+      "date" : "2026-11-29",
+      "unit" : "bpm",
+      "value" : 49
+    }
+  ],
+  "sleepTime" : [
+    {
+      "date" : "2026-11-29",
+      "stages" : {
+        "awake" : 0,
+        "core" : 83,
+        "deep" : 111,
+        "rem" : 33,
+        "unspecified" : 0
+      },
+      "unit" : "min",
+      "value" : 227
+    }
+  ],
+  "stepCount" : [
+    {
+      "date" : "2026-11-29",
+      "unit" : "count",
+      "value" : 10272
+    },
+    {
+      "date" : "2026-11-30",
+      "unit" : "count",
+      "value" : 4095
+    }
+  ],
+  "vo2Max" : [
+
+  ],
+  "walkingDistance" : [
+    {
+      "date" : "2026-11-29",
+      "unit" : "m",
+      "value" : 7248.4826625557616
+    },
+    {
+      "date" : "2026-11-30",
+      "unit" : "m",
+      "value" : 2723.3300000107847
+    }
+  ],
+  "walkingHeartRate" : [
+
+  ],
+  "weight" : [
+    {
+      "date" : "2026-11-29",
+      "unit" : "kg",
+      "value" : 63.700243373546755
+    },
+    {
+      "date" : "2026-11-30",
+      "unit" : "kg",
+      "value" : 63.199932429060972
+    }
+  ],
+  "wristTemperature" : [
+
+  ]
+}
