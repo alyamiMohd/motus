@@ -1,0 +1,130 @@
+{
+  "activeCalories" : [
+
+  ],
+  "basalCalories" : [
+
+  ],
+  "bmi" : [
+
+  ],
+  "bodyFat" : [
+
+  ],
+  "dietaryCarbohydrates" : [
+
+  ],
+  "dietaryEnergy" : [
+    {
+      "date" : "2026-12-02",
+      "unit" : "kcal",
+      "value" : 1304.7799987792969
+    }
+  ],
+  "dietaryFatTotal" : [
+
+  ],
+  "dietaryProtein" : [
+
+  ],
+  "exerciseMinutes" : [
+
+  ],
+  "exportInfo" : {
+    "appVersion" : "1.7.0",
+    "buildNumber" : "5",
+    "dataTypes" : [
+      "stepCount",
+      "walkingDistance",
+      "activeCalories",
+      "basalCalories",
+      "exerciseMinutes",
+      "flightsClimbed",
+      "restingHeartRate",
+      "walkingHeartRate",
+      "heartRateVariability",
+      "oxygenSaturation",
+      "respiratoryRate",
+      "weight",
+      "bmi",
+      "bodyFat",
+      "leanBodyMass",
+      "dietaryEnergy",
+      "dietaryProtein",
+      "dietaryCarbohydrates",
+      "dietaryFatTotal",
+      "sleepTime",
+      "vo2Max",
+      "wristTemperature"
+    ],
+    "endDate" : "2026-12-03",
+    "exportDate" : "2026-12-02T22:17:08Z",
+    "measurementSystem" : "metric",
+    "startDate" : "2026-12-02"
+  },
+  "flightsClimbed" : [
+    {
+      "date" : "2026-12-02",
+      "unit" : "count",
+      "value" : 2
+    }
+  ],
+  "heartRateVariability" : [
+
+  ],
+  "leanBodyMass" : [
+
+  ],
+  "oxygenSaturation" : [
+
+  ],
+  "respiratoryRate" : [
+
+  ],
+  "restingHeartRate" : [
+
+  ],
+  "sleepTime" : [
+
+  ],
+  "stepCount" : [
+    {
+      "date" : "2026-12-02",
+      "unit" : "count",
+      "value" : 6658
+    },
+    {
+      "date" : "2026-12-03",
+      "unit" : "count",
+      "value" : 23
+    }
+  ],
+  "vo2Max" : [
+
+  ],
+  "walkingDistance" : [
+    {
+      "date" : "2026-12-02",
+      "unit" : "m",
+      "value" : 4657.1075114910491
+    },
+    {
+      "date" : "2026-12-03",
+      "unit" : "m",
+      "value" : 16.310000000055879
+    }
+  ],
+  "walkingHeartRate" : [
+
+  ],
+  "weight" : [
+    {
+      "date" : "2026-12-02",
+      "unit" : "kg",
+      "value" : 62.799862242245943
+    }
+  ],
+  "wristTemperature" : [
+
+  ]
+}
