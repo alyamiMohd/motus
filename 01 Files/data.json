@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:07:49+03:00",
+ "updated": "2026-12-03T20:18:33+03:00",
  "days": {
   "2025-04-21": {
    "workout_count": 1,
@@ -4912,6 +4912,19 @@
    "workout_volume_kg": 4648,
    "workout_titles": [
     "Push"
+   ],
+   "steps": null,
+   "sleep_hours": null,
+   "calories": null,
+   "weight_kg": null,
+   "active_kcal": null
+  },
+  "2026-12-02": {
+   "workout_count": 1,
+   "workout_minutes": 91,
+   "workout_volume_kg": 3782,
+   "workout_titles": [
+    "Pull"
    ],
    "steps": null,
    "sleep_hours": null,
