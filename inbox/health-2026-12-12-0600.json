@@ -1,0 +1,135 @@
+{
+  "activeCalories" : [
+
+  ],
+  "basalCalories" : [
+
+  ],
+  "bmi" : [
+
+  ],
+  "bodyFat" : [
+
+  ],
+  "dietaryCarbohydrates" : [
+
+  ],
+  "dietaryEnergy" : [
+    {
+      "date" : "2026-12-11",
+      "unit" : "kcal",
+      "value" : 3235.6490020751953
+    }
+  ],
+  "dietaryFatTotal" : [
+
+  ],
+  "dietaryProtein" : [
+
+  ],
+  "exerciseMinutes" : [
+
+  ],
+  "exportInfo" : {
+    "appVersion" : "1.7.0",
+    "buildNumber" : "5",
+    "dataTypes" : [
+      "stepCount",
+      "walkingDistance",
+      "activeCalories",
+      "basalCalories",
+      "exerciseMinutes",
+      "flightsClimbed",
+      "restingHeartRate",
+      "walkingHeartRate",
+      "heartRateVariability",
+      "oxygenSaturation",
+      "respiratoryRate",
+      "weight",
+      "bmi",
+      "bodyFat",
+      "leanBodyMass",
+      "dietaryEnergy",
+      "dietaryProtein",
+      "dietaryCarbohydrates",
+      "dietaryFatTotal",
+      "sleepTime",
+      "vo2Max",
+      "wristTemperature"
+    ],
+    "endDate" : "2026-12-12",
+    "exportDate" : "2026-12-12T03:00:00Z",
+    "measurementSystem" : "metric",
+    "startDate" : "2026-12-11"
+  },
+  "flightsClimbed" : [
+    {
+      "date" : "2026-12-11",
+      "unit" : "count",
+      "value" : 2
+    },
+    {
+      "date" : "2026-12-12",
+      "unit" : "count",
+      "value" : 1
+    }
+  ],
+  "heartRateVariability" : [
+
+  ],
+  "leanBodyMass" : [
+
+  ],
+  "oxygenSaturation" : [
+
+  ],
+  "respiratoryRate" : [
+
+  ],
+  "restingHeartRate" : [
+
+  ],
+  "sleepTime" : [
+
+  ],
+  "stepCount" : [
+    {
+      "date" : "2026-12-11",
+      "unit" : "count",
+      "value" : 3174.3483651737793
+    },
+    {
+      "date" : "2026-12-12",
+      "unit" : "count",
+      "value" : 997.65163482622063
+    }
+  ],
+  "vo2Max" : [
+
+  ],
+  "walkingDistance" : [
+    {
+      "date" : "2026-12-11",
+      "unit" : "m",
+      "value" : 2250.4435608417143
+    },
+    {
+      "date" : "2026-12-12",
+      "unit" : "m",
+      "value" : 717.78633636679774
+    }
+  ],
+  "walkingHeartRate" : [
+
+  ],
+  "weight" : [
+    {
+      "date" : "2026-12-11",
+      "unit" : "kg",
+      "value" : 64.80020625505081
+    }
+  ],
+  "wristTemperature" : [
+
+  ]
+}
