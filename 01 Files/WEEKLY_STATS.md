@@ -6,6 +6,7 @@ A week appears here the first time the job runs after it ends.
 
 | Week | Sleep (h) | Steps | Calories | Weight (kg) | Workouts | Lift (min) | Volume (kg) |
 |---|---|---|---|---|---|---|---|
+| 6 Dec – 12 Dec 2026 | – | – | – | – | 3 | 189 | 11,703 |
 | 29 Nov – 5 Dec 2026 | – | – | – | – | 4 | 271 | 20,410 |
 | 22 Nov – 28 Nov 2026 | – | 1,044 | 1,241 | 64.9 | 4 | 216 | 23,002 |
 | 15 Nov – 21 Nov 2026 | 10.5 | 7,592 | 1,325 | 64.0 | 4 | 347 | 23,314 |

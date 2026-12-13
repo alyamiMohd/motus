@@ -1444,6 +1444,23 @@
     "calories": 0,
     "weight_kg": 0
    }
+  },
+  {
+   "start": "2026-12-06",
+   "end": "2026-12-12",
+   "sleep_hours": null,
+   "steps": null,
+   "calories": null,
+   "weight_kg": null,
+   "workouts": 3,
+   "workout_minutes": 189,
+   "workout_volume_kg": 11703,
+   "days_with_data": {
+    "sleep_hours": 0,
+    "steps": 0,
+    "calories": 0,
+    "weight_kg": 0
+   }
   }
  ]
 }
