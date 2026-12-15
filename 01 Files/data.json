@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:31:26+03:00",
+ "updated": "2026-12-15T15:00:16+03:00",
  "days": {
   "2025-04-21": {
    "workout_count": 1,
@@ -4977,6 +4977,19 @@
    "workout_volume_kg": 6674,
    "workout_titles": [
     "Upper (Jeff Nipples)"
+   ],
+   "steps": null,
+   "sleep_hours": null,
+   "calories": null,
+   "weight_kg": null,
+   "active_kcal": null
+  },
+  "2026-12-14": {
+   "workout_count": 1,
+   "workout_minutes": 81,
+   "workout_volume_kg": 7755,
+   "workout_titles": [
+    "Legs - 📷❌"
    ],
    "steps": null,
    "sleep_hours": null,
