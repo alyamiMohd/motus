@@ -1,0 +1,126 @@
+{
+  "activeCalories" : [
+
+  ],
+  "basalCalories" : [
+
+  ],
+  "bmi" : [
+
+  ],
+  "bodyFat" : [
+
+  ],
+  "dietaryCarbohydrates" : [
+
+  ],
+  "dietaryEnergy" : [
+    {
+      "date" : "2026-12-27",
+      "unit" : "kcal",
+      "value" : 2450
+    }
+  ],
+  "dietaryFatTotal" : [
+
+  ],
+  "dietaryProtein" : [
+
+  ],
+  "exerciseMinutes" : [
+
+  ],
+  "exportInfo" : {
+    "appVersion" : "1.8.1",
+    "buildNumber" : "3",
+    "dataTypes" : [
+      "stepCount",
+      "walkingDistance",
+      "activeCalories",
+      "basalCalories",
+      "exerciseMinutes",
+      "flightsClimbed",
+      "restingHeartRate",
+      "walkingHeartRate",
+      "heartRateVariability",
+      "oxygenSaturation",
+      "respiratoryRate",
+      "weight",
+      "bmi",
+      "bodyFat",
+      "leanBodyMass",
+      "dietaryEnergy",
+      "dietaryProtein",
+      "dietaryCarbohydrates",
+      "dietaryFatTotal",
+      "sleepTime",
+      "vo2Max",
+      "wristTemperature"
+    ],
+    "endDate" : "2026-12-28",
+    "exportDate" : "2026-12-27T22:00:03Z",
+    "measurementSystem" : "metric",
+    "startDate" : "2026-12-27"
+  },
+  "flightsClimbed" : [
+    {
+      "date" : "2026-12-27",
+      "unit" : "count",
+      "value" : 6
+    }
+  ],
+  "heartRateVariability" : [
+
+  ],
+  "leanBodyMass" : [
+
+  ],
+  "oxygenSaturation" : [
+
+  ],
+  "respiratoryRate" : [
+
+  ],
+  "restingHeartRate" : [
+
+  ],
+  "sleepTime" : [
+
+  ],
+  "stepCount" : [
+    {
+      "date" : "2026-12-27",
+      "unit" : "count",
+      "value" : 22323
+    },
+    {
+      "date" : "2026-12-28",
+      "unit" : "count",
+      "value" : 250
+    }
+  ],
+  "vo2Max" : [
+
+  ],
+  "walkingDistance" : [
+    {
+      "date" : "2026-12-27",
+      "unit" : "m",
+      "value" : 15544.090607130434
+    },
+    {
+      "date" : "2026-12-28",
+      "unit" : "m",
+      "value" : 164.29000000003725
+    }
+  ],
+  "walkingHeartRate" : [
+
+  ],
+  "weight" : [
+
+  ],
+  "wristTemperature" : [
+
+  ]
+}
